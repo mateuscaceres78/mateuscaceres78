@@ -35,26 +35,22 @@
 ---
 
 
+
+<h2 align="center">Estatísticas do GitHub</h2>
+
+<div align="center">
+  <img src="https://gitshine.com/api?username=mateuscaceres78&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" height="165" />
+  <img src="https://gitshine.com/api/top-langs/?username=mateuscaceres78&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA" height="165" />
+</div>
+
+---
+
 <h2 align="center">Atividade de Contribuição</h2>
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mateuscaceres78&bg_color=0D1117&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
+  <img src="https://gitshine.com/graph?username=mateuscaceres78&bg_color=0D1117&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
 </div>
 
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mateuscaceres78&bg_color=0D1117&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
 
 ## Connect With Me
 
