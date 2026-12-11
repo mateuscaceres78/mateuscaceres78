@@ -24,6 +24,26 @@
 
 ---
 
+
+---
+
+## My Portfolio
+
+<div align="center">
+
+  <a href="https://autumn-math-314d.mateuscaceres78.workers.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-000000?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  </a>
+
+  <p>
+    Check out my personal portfolio and discover my projects.
+  </p>
+
+</div>
+
+---
+
+ 
 ## Technologies & Tools
 
 <div align="center">
