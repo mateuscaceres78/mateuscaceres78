@@ -34,15 +34,15 @@
 
 ---
 
-## GitHub Statistics
+
+<h2 align="center">Atividade de Contribuição</h2>
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mateuscaceres78&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateuscaceres78&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mateuscaceres78&bg_color=0D1117&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
+
 
 ---
 
